@@ -2,7 +2,6 @@
 #include <stdlib.h>
 #include <string.h>
 #include <stdbool.h>
-//#include <windows.h>
 
 #define nn 20  // Максимальное количество хоккеистов
 
@@ -24,10 +23,6 @@ void upor(int n, struct hockey a[]);
 void poisk(int n, struct hockey a[]);
 
 int main(void) {
-    // Включаем UTF-8 для корректного отображения кириллицы
-    // SetConsoleOutputCP(CP_UTF8);
-    // SetConsoleCP(CP_UTF8);
-
     int n;
     struct hockey a[nn];
 
